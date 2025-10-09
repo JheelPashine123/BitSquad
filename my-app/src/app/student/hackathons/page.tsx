@@ -1,3 +1,3 @@
 export default function HackathonsPage(){
-  return <div className="p-8">Student Hackathons - placeholder</div>
+  return <div className="p-8">Student hackathons - placeholder</div>
 }
