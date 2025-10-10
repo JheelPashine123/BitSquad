@@ -7,3 +7,40 @@ html, body, #__next {
 }
 
 /* Add global styles here */
+:root {
+  --bg: #f7f7fb; /* very light background */
+  --card: #ffffff; /* card background */
+  --muted: #7c6cff; /* muted violet */
+  --text: #0b1020; /* dark text */
+  --accent: #7c3aed; /* violet accent */
+  --accent-2: #5b21b6; /* darker violet */
+}
+
+body {
+  background: linear-gradient(180deg, #fbfbff 0%, var(--bg) 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Small helpers for components that don't use Tailwind classes */
+.theme-card {
+  background-color: var(--card);
+  color: var(--text);
+  border: 1px solid rgba(16,24,40,0.04);
+  box-shadow: 0 6px 18px rgba(11,16,32,0.06);
+}
+
+.theme-muted {
+  color: var(--muted);
+}
+
+/* Nice default for inputs/selects */
+.theme-input {
+  background: #fff;
+  color: var(--text);
+  border: 1px solid rgba(16,24,40,0.06);
+  padding: 0.375rem 0.5rem;
+  border-radius: 0.375rem;
+}
